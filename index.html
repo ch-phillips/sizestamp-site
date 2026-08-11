@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SizeStamp Support</title>
+<meta name="description" content="SizeStamp support, privacy and subscription information.">
+<style>
+:root {
+  --bg: #f7f7f5;
+  --card: #ffffff;
+  --text: #172229;
+  --muted: #657177;
+  --line: #dfe5e3;
+  --accent: #0aa89e;
+  --accent-soft: #dff5f2;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+}
+.wrap { max-width: 860px; margin: 0 auto; padding: 28px 20px 64px; }
+header {
+  display: flex; align-items: center; justify-content: space-between;
+  gap: 16px; padding: 10px 0 28px;
+}
+.brand { display: flex; align-items: center; gap: 12px; font-size: 1.35rem; font-weight: 800; }
+.logo {
+  width: 44px; height: 44px; border-radius: 50%;
+  display: grid; place-items: center; background: #11191d;
+  color: white; font-weight: 900; letter-spacing: -2px;
+}
+.logo span:first-child { color: #0aa89e; }
+nav { display: flex; gap: 16px; flex-wrap: wrap; }
+a { color: #087f78; text-decoration: none; }
+a:hover { text-decoration: underline; }
+.hero, .card {
+  background: var(--card); border: 1px solid var(--line);
+  border-radius: 22px; padding: 28px;
+}
+.hero h1 { margin: 0 0 8px; font-size: clamp(2rem, 5vw, 3.2rem); line-height: 1.05; }
+.hero p { color: var(--muted); font-size: 1.08rem; margin-bottom: 0; }
+.card { margin-top: 18px; }
+h1, h2, h3 { letter-spacing: -0.02em; }
+h2 { margin-top: 0; font-size: 1.45rem; }
+h3 { margin-top: 28px; font-size: 1.08rem; }
+p, li { color: #354249; }
+ul { padding-left: 22px; }
+.meta {
+  display: inline-block; background: var(--accent-soft); color: #087f78;
+  border-radius: 999px; padding: 6px 10px; font-size: .88rem; font-weight: 700;
+}
+.notice {
+  border-left: 4px solid var(--accent); background: #f0faf8;
+  padding: 14px 16px; border-radius: 10px;
+}
+footer {
+  margin-top: 34px; padding-top: 20px; border-top: 1px solid var(--line);
+  color: var(--muted); font-size: .9rem;
+}
+.button {
+  display: inline-block; margin-top: 12px; padding: 11px 16px;
+  background: var(--accent); color: white; border-radius: 13px; font-weight: 800;
+}
+.button:hover { text-decoration: none; opacity: .92; }
+@media (max-width: 620px) {
+  header { align-items: flex-start; flex-direction: column; }
+  .hero, .card { padding: 21px; border-radius: 18px; }
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header><div class="brand"><div class="logo"><span>S</span><span>S</span></div><span>SizeStamp</span></div><nav><a href="index.html">Support</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></nav></header>
+<section class="hero">
+  <span class="meta">SizeStamp Support</span>
+  <h1>Measure once. List faster.</h1>
+  <p>SizeStamp helps resale sellers create clear, annotated measurement photos for clothing, shoes, bags, homewares and other items.</p>
+</section>
+<section class="card">
+  <h2>Need help?</h2>
+  <p>For support, billing questions, privacy enquiries or bug reports, email:</p>
+  <p><strong><a href="mailto:ch_phillips@proton.me">ch_phillips@proton.me</a></strong></p>
+  <p>Please include your device type and a short description of the issue. Do not send payment-card details.</p>
+</section>
+<section class="card">
+  <h2>Subscriptions</h2>
+  <p>SizeStamp includes a free export allowance. SizeStamp Pro provides unlimited annotated measurement-photo exports.</p>
+  <p>Subscriptions are purchased and managed through the Apple App Store or Google Play. Prices and billing periods shown in the app are supplied by the relevant store and can vary by country or region.</p>
+</section>
+<section class="card">
+  <h2>Privacy and terms</h2>
+  <p><a class="button" href="privacy.html">Privacy Policy</a></p>
+  <p><a href="terms.html">Terms of Use</a></p>
+</section>
+<footer>SizeStamp is operated by ScopeBid in Australia.</footer>
+</div>
+</body>
+</html>
